@@ -1,0 +1,3 @@
+examples/apollo-13/*.html linguist-generated=true -text
+examples/apollo-13/mission.txt -text -diff
+examples/apollo-13/mission.pdf binary

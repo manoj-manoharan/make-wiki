@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apollo 13 · Seven ways to read one report</title>
+<style>
+:root{color-scheme:light;--green:#086655;--line:#cbd9d1}
+*{box-sizing:border-box}
+body{margin:0;background:#fffefa;color:#18382f;font:16px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1080px,90%);margin:auto}
+header,footer,.filters,.hero,.head{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{border-bottom:1px solid var(--line);padding:18px 0;font-size:14px}
+b{font:600 26px Georgia,serif;letter-spacing:-1px}
+a{color:var(--green);text-underline-offset:4px}
+.hero{padding:38px 0}
+img{width:34%}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(42px,5vw,70px)/1.05 Georgia,serif;letter-spacing:-.05em;margin:10px 0 18px}
+p{color:#4a635a;max-width:60ch}
+small,.path{font-size:12px;font-weight:600;color:var(--green);letter-spacing:.09em;text-transform:uppercase}
+.filters{justify-content:start;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+button{cursor:pointer;background:none;color:var(--green);border:1px solid var(--line);border-radius:20px;padding:7px 16px;font:500 14px system-ui,sans-serif}
+button:hover,article:hover{background:#f1f7f2}
+button[aria-pressed=true]{background:var(--green);color:white}
+section{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{border:1px solid var(--line);border-radius:12px;padding:23px 25px;position:relative}
+article a{text-decoration:none}
+article a:after{content:"";position:absolute;inset:0}
+h2{font:normal 30px Georgia,serif;letter-spacing:-.035em}
+.head{margin-bottom:9px;color:var(--green)}
+.path{border-top:1px solid var(--line);padding-top:14px;margin-top:20px;letter-spacing:0;text-transform:none;font-size:14px;font-weight:500}
+footer{border-top:1px solid var(--line);margin:32px auto;padding:18px 0;font-size:14px;flex-wrap:wrap}
+@media(max-width:750px){section{grid-template-columns:1fr}.hero{padding:25px 0}.hero img{display:none}article{padding:18px}h2{font-size:26px}.filters button{padding:7px 11px}}
+</style>
+</head>
+<body>
+<header><b>make-wiki</b><a href="mission.pdf">Original report ↗</a></header>
+<main>
+<div class="hero"><div><small>Apollo 13 &nbsp; / &nbsp; September 1970</small>
+<h1>Seven ways to read<br>one mission report</h1>
+<p>How did the crew and ground teams bring Apollo 13 home? Explore the same question through seven outlines. Each wiki includes all 152 pages of the NASA scan.</p></div>
+<img src="flight.svg" alt=""></div>
+<nav class="filters" aria-label="Filter by intent">
+<button aria-pressed="true">All seven</button>
+<button aria-pressed="false">Understand</button>
+<button aria-pressed="false">Investigate</button>
+<button aria-pressed="false">Follow</button>
+</nav>
+<section aria-label="Example wikis">
+<article data-group="Understand"><div class="head"><h2><a href="reference.html">Reference</a></h2>01 ↗</div><p>Which part of the spacecraft supplied electricity?</p><div class="path">Service module → Fuel cells</div></article>
+<article data-group="Understand"><div class="head"><h2><a href="conceptual.html">Conceptual</a></h2>02 ↗</div><p>How did electricity use affect the water supply?</p><div class="path">Time and supplies → Power and cooling → Cooling water</div></article>
+<article data-group="Investigate"><div class="head"><h2><a href="decisions.html">Decision record</a></h2>03 ↗</div><p>Why did controllers change the landing area?</p><div class="path">Change the landing area → First projection</div></article>
+<article data-group="Investigate"><div class="head"><h2><a href="comparison.html">Comparison</a></h2>04 ↗</div><p>What did each module contribute to the return?</p><div class="path">Electrical power → Supply or reserve</div></article>
+<article data-group="Investigate"><div class="head"><h2><a href="summary.html">Argument</a></h2>05 ↗</div><p>What did NASA conclude, and what remained uncertain?</p><div class="path">Why the landing was lost → What tests did not establish</div></article>
+<article data-group="Follow"><div class="head"><h2><a href="timeline.html">Timeline</a></h2>06 ↗</div><p>When did the astronauts change course?</p><div class="path">Hours 61 to 80 → Free return → Faster return</div></article>
+<article data-group="Follow"><div class="head"><h2><a href="guide.html">Procedure</a></h2>07 ↗</div><p>How did the crew use spare cartridges to clean the air?</p><div class="path">Maintain cabin air → Connect the air circuit</div></article>
+</section>
+</main>
+<footer><p>These are historical examples. OCR can contain errors. Each highlighted page links to the original scan.</p><a href="https://ntrs.nasa.gov/citations/19710003598">NASA · MSC-02680 ↗</a></footer>
+<script>
+const buttons=document.querySelectorAll('button');
+buttons.forEach((button,i)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ document.querySelectorAll('article').forEach(a=>a.hidden=i!==0&&a.dataset.group!==button.textContent);
+});
+</script>
+</body>
+</html>

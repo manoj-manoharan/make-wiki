@@ -1,0 +1,146 @@
+[
+  {
+    "id": "home",
+    "title": "Apollo 13, hour by hour",
+    "body": "About 56 hours after launch, an [oxygen tank failure](incident) ended the landing attempt. The crew [changed course](course), [conserved supplies](coast) and [returned to Earth](entry) near hour 143.",
+    "sources": [
+      "1.7",
+      "1.11",
+      "1.12",
+      "1.77"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "incident",
+    "title": "Hours 46 to 59",
+    "body": "The first unusual [gauge reading](gauge) came hours before the crew heard a [bang](bang). By hour 58 and 40 minutes the crew had [changed power sources](switch).",
+    "sources": [
+      "1.98",
+      "1.77"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "gauge",
+    "title": "46 h 40 min · Gauge",
+    "body": "The quantity gauge for oxygen tank 2 went to the top of its scale. The report says operation was normal for the next nine hours.",
+    "sources": [
+      "1.98"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "bang",
+    "title": "About 55 h 55 min · Alarm",
+    "body": "The crew heard a bang and felt the spacecraft vibrate. A computer restarted. An alarm indicated low voltage. The commander later saw material escaping from the service module.",
+    "sources": [
+      "1.98",
+      "1.62"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "switch",
+    "title": "58 h 40 min · Changeover",
+    "body": "The crew had activated the lunar module and shut down the command and service modules. The command module still had 99 ampere-hours in its entry batteries.",
+    "sources": [
+      "1.77",
+      "1.48"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "course",
+    "title": "Hours 61 to 80",
+    "body": "The descent engine first [restored a return path](first). A [second firing](second) after the lunar flyby shortened the flight.",
+    "sources": [
+      "1.7",
+      "1.11",
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "first",
+    "title": "About 61½ h · Free return",
+    "body": "The crew fired the lunar module descent engine with the spacecraft still docked. The new path led toward a landing in the Indian Ocean near hour 152.",
+    "sources": [
+      "1.11",
+      "1.12",
+      "1.63"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "second",
+    "title": "About 79½ h · Faster return",
+    "body": "The next firing moved the expected landing to the South Pacific near hour 143. The main recovery force was there.",
+    "sources": [
+      "1.11",
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "coast",
+    "title": "The coast to Earth",
+    "body": "The crew [adjusted the entry path](corrections). During the coast, power from the lunar module also [charged the entry batteries](recharge).",
+    "sources": [
+      "1.12",
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "corrections",
+    "title": "Hours 105 and 137",
+    "body": "A correction near hour 105 brought the predicted entry angle back within limits. A final adjustment about five hours before entry increased the angle slightly.",
+    "sources": [
+      "1.11",
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "recharge",
+    "title": "About 112 h · Charging",
+    "body": "The lunar module supplied about seven amperes to charge the command module batteries. Charging continued for about 15 hours.",
+    "sources": [
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "entry",
+    "title": "The last five hours",
+    "body": "The crew [separated the modules](separation) and entered the atmosphere in the command module. After landing, a [helicopter](pickup) took them to the recovery ship.",
+    "sources": [
+      "1.12",
+      "1.78",
+      "1.81"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "separation",
+    "title": "Two separations",
+    "body": "The service module came off first. The crew saw the missing panel. They kept the lunar module until about an hour before entry.",
+    "sources": [
+      "1.69",
+      "1.12",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "pickup",
+    "title": "Landing and recovery",
+    "body": "The command module landed near the target. Swimmers helped secure it. A helicopter took the crew to Iwo Jima, where they spent the night.",
+    "sources": [
+      "1.12",
+      "1.81"
+    ],
+    "art": "../flight.svg"
+  }
+]

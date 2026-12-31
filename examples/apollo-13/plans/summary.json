@@ -1,0 +1,138 @@
+[
+  {
+    "id": "home",
+    "title": "Why the crew survived",
+    "body": "NASA credited the safe return to [the lunar module as a backup](backup) and [joint training](training). Its report also explained [why the mission had to end early](cause) and identified [limits to the outcome](limits).",
+    "sources": [
+      "1.135",
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "backup",
+    "title": "The backup worked",
+    "body": "The lunar module supported the crew for about twice its design life. The report describes how the teams [reduced consumption](consumption) and [extended air treatment](air).",
+    "sources": [
+      "1.135",
+      "1.50",
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "consumption",
+    "title": "Evidence from water use",
+    "body": "Water limited how long the crew could use the lunar module. At separation, the remaining water could provide about 18 more hours of cooling at the reduced power level.",
+    "sources": [
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "air",
+    "title": "Evidence from the air circuit",
+    "body": "Ground teams tested command module cartridges in a new arrangement. The crew used them to remove carbon dioxide in the lunar module.",
+    "sources": [
+      "1.42",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "training",
+    "title": "NASA credited joint training",
+    "body": "NASA linked the crew’s response to training with ground personnel. The report describes a [late crew change](crew) and how the team [adapted its checklists](adapt).",
+    "sources": [
+      "1.135",
+      "1.54",
+      "1.62"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "crew",
+    "title": "A new pilot before launch",
+    "body": "The backup command module pilot joined the crew shortly before launch. The pilots reported that the change left no training gaps for the emergency.",
+    "sources": [
+      "1.54"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "adapt",
+    "title": "An assumption that changed",
+    "body": "The activation checklist assumed the crew wore suits. They opened suit flow valves and took out hoses to establish air flow in the cabin.",
+    "sources": [
+      "1.62"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "cause",
+    "title": "Why the landing was lost",
+    "body": "NASA traced the abort to the loss of primary oxygen. The report connects [electrical faults](short) to [loss of fuel cell power](cells). It leaves a [detail of the damage](uncertain) uncertain.",
+    "sources": [
+      "1.135",
+      "1.98",
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "short",
+    "title": "Evidence from the current trace",
+    "body": "The report identifies a short circuit soon after the fans in oxygen tank 2 started. It attributes the rise in tank temperature and pressure to insulation that caught fire.",
+    "sources": [
+      "1.98"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "cells",
+    "title": "Evidence from the fuel cells",
+    "body": "Two cells used the oxygen left in their lines after their valves closed. The last cell shut down about two hours later as tank 1 lost pressure.",
+    "sources": [
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "uncertain",
+    "title": "What tests did not establish",
+    "body": "The report considered whether burning insulation helped raise pressure in bay 4. Ground tests did not confirm that the Mylar insulation burned under the likely conditions.",
+    "sources": [
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "limits",
+    "title": "What the return achieved",
+    "body": "The crew came home, but [the planned landing](landing) did not take place. NASA also reported [scientific results](results) from the flight.",
+    "sources": [
+      "1.7",
+      "1.135"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "landing",
+    "title": "The original objective",
+    "body": "The mission plan called for a precision landing in the Fra Mauro highlands. Loss of oxygen and primary power ended that attempt.",
+    "sources": [
+      "1.10",
+      "1.7"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "results",
+    "title": "Work that continued",
+    "body": "The report lists three completed experiments. They covered lightning, photographs of Earth and the impact of a rocket stage on the Moon.",
+    "sources": [
+      "1.135"
+    ],
+    "art": "../flight.svg"
+  }
+]

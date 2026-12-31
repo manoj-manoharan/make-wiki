@@ -1,0 +1,132 @@
+[
+  {
+    "id": "home",
+    "title": "What kept the crew alive?",
+    "body": "The crew needed [power and breathable air](coupling), enough [time and supplies](margin) to reach Earth, and a [working command module](reserve) for entry. The lunar module helped meet all three needs.",
+    "sources": [
+      "1.7",
+      "1.12",
+      "1.77",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "coupling",
+    "title": "One supply, two uses",
+    "body": "The same oxygen supply served the crew and the fuel cells. Its loss affected both [electricity](electricity) and [life support](breathing).",
+    "sources": [
+      "1.77",
+      "1.7"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "electricity",
+    "title": "Oxygen and electricity",
+    "body": "The fuel cells needed oxygen to produce power. Two cells stopped when their oxygen lines emptied. Falling pressure in the remaining tank later forced shutdown of the third cell.",
+    "sources": [
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "breathing",
+    "title": "Oxygen and carbon dioxide",
+    "body": "The lunar module supplied oxygen. A separate system had to [remove carbon dioxide](filter) from the cabin air.",
+    "sources": [
+      "1.42",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "filter",
+    "title": "The air circuit",
+    "body": "A hose took cabin air through command module cartridges into the lunar module air circuit. Ground teams tested the arrangement before the crew used it.",
+    "sources": [
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "margin",
+    "title": "Time and supplies",
+    "body": "The first return route required about 90 more hours of support. Mission control could reduce this demand by [shortening the trip](time) and by [using less power](heat).",
+    "sources": [
+      "1.12",
+      "1.50",
+      "1.77"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "time",
+    "title": "Time in flight",
+    "body": "The second large engine firing moved the expected landing from about hour 152 to hour 143. The new landing area also had better recovery support.",
+    "sources": [
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "heat",
+    "title": "Power and cooling",
+    "body": "Electrical equipment produced heat. The lunar module used water for cooling. Switching off equipment helped save this [limited supply](water) but made the [cabin cold](cold).",
+    "sources": [
+      "1.42",
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "water",
+    "title": "Cooling water",
+    "body": "Water was the most restrictive supply during the return. About 50 pounds remained at separation. At the reduced power level this could provide about 18 more hours of cooling.",
+    "sources": [
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "cold",
+    "title": "The cost of saving power",
+    "body": "With little equipment running, less heat entered the cabin. The crew felt cold even though the cooling equipment worked normally for the reduced load.",
+    "sources": [
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "reserve",
+    "title": "A reserve for entry",
+    "body": "The command module needed electrical power for the last part of the flight. The crew [protected its reserve](charge) and prepared to [transfer control](transfer) before separation.",
+    "sources": [
+      "1.12",
+      "1.77",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "charge",
+    "title": "Stored power",
+    "body": "The crew shut down command module systems. The lunar module later supplied electricity to bring the three entry batteries close to full charge.",
+    "sources": [
+      "1.12",
+      "1.48"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "transfer",
+    "title": "Independent operation",
+    "body": "The crew turned the command module back on and aligned its guidance platform. After separation the command module used its own guidance system for entry.",
+    "sources": [
+      "1.69",
+      "1.8",
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  }
+]

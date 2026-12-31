@@ -1,0 +1,127 @@
+[
+  {
+    "id": "home",
+    "title": "The decisions that brought Apollo 13 home",
+    "body": "Flight controllers [ended the landing attempt](abort), [changed the return route](route) and [limited power use](load). They also chose [when to separate the modules](handoff).",
+    "sources": [
+      "1.77",
+      "1.12",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "abort",
+    "title": "End the landing attempt",
+    "body": "The loss of [oxygen and primary power](failure) forced the abort. Controllers assigned [life support and propulsion](backup) to the lunar module.",
+    "sources": [
+      "1.7",
+      "1.77"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "failure",
+    "title": "Why the mission changed",
+    "body": "The service module supplied oxygen to the crew and to the fuel cells. Tank 2 lost pressure. The pressure in tank 1 also fell, which left the last fuel cell with about two hours of operation.",
+    "sources": [
+      "1.7",
+      "1.77"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "backup",
+    "title": "What took over",
+    "body": "The crew activated the lunar module. They shut down the command and service modules to preserve supplies for entry.",
+    "sources": [
+      "1.77"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "route",
+    "title": "Change the landing area",
+    "body": "The first maneuver made a return possible. The [Indian Ocean plan](indian) left little spare capacity. A second firing put the spacecraft on a [shorter route](pacific).",
+    "sources": [
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "indian",
+    "title": "First projection",
+    "body": "The first route required about 90 hours of lunar module support. Supplies were tight and little recovery support was available at the projected landing point.",
+    "sources": [
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "pacific",
+    "title": "Revised projection",
+    "body": "The second firing cut about nine hours from the projected flight. It also moved the landing to the South Pacific, where the main recovery force was available.",
+    "sources": [
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "load",
+    "title": "Run essential equipment only",
+    "body": "Flight control tracked power and [cooling water](cooling). The crew kept essential systems on. The lower power level had a [cost for the crew](comfort).",
+    "sources": [
+      "1.77",
+      "1.50",
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "cooling",
+    "title": "Why water mattered",
+    "body": "The lunar module used water to cool equipment and the cabin. Water was the tightest limit. Switching off equipment reduced the need for cooling.",
+    "sources": [
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "comfort",
+    "title": "A colder cabin",
+    "body": "The cabin became uncomfortable as the equipment produced less heat. The report says the cooling system operated normally under those conditions.",
+    "sources": [
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "handoff",
+    "title": "Keep the lunar module attached",
+    "body": "Controllers wanted to [save command module power](reserve). They tested the [sequence for entry](checks) before sending it to the crew.",
+    "sources": [
+      "1.12",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "reserve",
+    "title": "Why wait?",
+    "body": "The longer the lunar module supplied power, the more command module power was available for entry. The crew separated the service module first.",
+    "sources": [
+      "1.12",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "checks",
+    "title": "How the team checked the plan",
+    "body": "Controllers used a simulator to verify the entry procedures. The crew fitted the tunnel hatch and checked for leaks before they released the lunar module.",
+    "sources": [
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  }
+]

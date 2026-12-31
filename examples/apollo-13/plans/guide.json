@@ -1,0 +1,138 @@
+[
+  {
+    "id": "home",
+    "title": "How the crew returned",
+    "body": "The crew [transferred operations](activate), [set a course for Earth](return), [maintained cabin air](air) and [prepared for entry](prepare). These are the recovery steps that NASA recorded for Apollo 13.",
+    "sources": [
+      "1.62",
+      "1.12",
+      "1.42",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "activate",
+    "title": "1 · Transfer operations",
+    "body": "The crew [adapted an existing checklist](checklist) to start the lunar module. Ground instructions then guided the [shutdown](shutdown) of the other modules.",
+    "sources": [
+      "1.62"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "checklist",
+    "title": "Adapt the checklist",
+    "body": "The activation checklist assumed that the crew wore suits. To supply air without them, the crew opened suit flow valves and took the hoses out of storage.",
+    "sources": [
+      "1.62"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "shutdown",
+    "title": "Set a known starting point",
+    "body": "The crew set each switch and circuit breaker in the command module as ground control instructed. This gave later procedures a known starting point.",
+    "sources": [
+      "1.62"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "return",
+    "title": "2 · Set a course for Earth",
+    "body": "The crew [restored a return path](path) and then [shortened the trip](shorten). Two smaller corrections adjusted the angle of entry.",
+    "sources": [
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "path",
+    "title": "Restore the return path",
+    "body": "The crew aligned the two guidance platforms. They fired the lunar module descent engine with both spacecraft still connected. This restored the free-return path.",
+    "sources": [
+      "1.12",
+      "1.63"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "shorten",
+    "title": "Shorten the trip",
+    "body": "The crew checked the alignment of the lunar module platform. After they passed the Moon, they fired the descent engine again. This moved the landing to the South Pacific.",
+    "sources": [
+      "1.7",
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "air",
+    "title": "3 · Maintain cabin air",
+    "body": "Ground teams [tested a new arrangement](test) for removing carbon dioxide. The crew [connected the cartridges](connect) and then [increased capacity](capacity).",
+    "sources": [
+      "1.42",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "test",
+    "title": "Test on the ground",
+    "body": "During the flight, ground teams assembled and tested the arrangement with command module cartridges before the crew used it in the spacecraft.",
+    "sources": [
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "connect",
+    "title": "Connect the air circuit",
+    "body": "The crew used plastic bags to seal the cartridges to the hose system. Air passed through the cartridges into the lunar module suit circuit.",
+    "sources": [
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "capacity",
+    "title": "Add cartridges",
+    "body": "After about 20 hours with two cartridges, the crew added a cartridge on top of each one. This improved carbon dioxide removal.",
+    "sources": [
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "prepare",
+    "title": "4 · Prepare for entry",
+    "body": "The crew released the service module first. They [activated the command module](restart) and [separated from the lunar module](undock) before entry.",
+    "sources": [
+      "1.12",
+      "1.69",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "restart",
+    "title": "Restore command module power",
+    "body": "The lunar module had charged the entry batteries. The crew powered up the command module and used ground data and star observations to align its guidance platform.",
+    "sources": [
+      "1.12",
+      "1.69"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "undock",
+    "title": "Release the lunar module",
+    "body": "The crew fitted the hatch and checked for leaks. When the modules undocked, pressure in the connecting tunnel pushed them apart.",
+    "sources": [
+      "1.78",
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  }
+]

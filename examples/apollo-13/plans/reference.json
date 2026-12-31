@@ -1,0 +1,140 @@
+[
+  {
+    "id": "home",
+    "title": "Apollo 13 by system",
+    "body": "The [service module](service) lost its primary oxygen supply. The [lunar module](lunar) supported the crew until they could use the [command module](command) for entry. The [ground teams](ground) helped throughout the return.",
+    "sources": [
+      "1.7",
+      "1.77",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "service",
+    "title": "Service module",
+    "body": "The service module carried [two oxygen tanks](tanks). They supplied oxygen for breathing and for the [fuel cells](cells) that produced electricity.",
+    "sources": [
+      "1.77",
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "tanks",
+    "title": "Oxygen tanks",
+    "body": "Tank 2 lost pressure suddenly. Pressure in tank 1 fell more slowly. It could still supply fuel cell 2 for about two hours.",
+    "sources": [
+      "1.7",
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "cells",
+    "title": "Fuel cells",
+    "body": "The oxygen valves for cells 1 and 3 closed. The cells used the oxygen left in their lines. Both stopped supplying power about two and a half minutes later.",
+    "sources": [
+      "1.99"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "lunar",
+    "title": "Lunar module",
+    "body": "The crew used the lunar module for [propulsion](engine), [cabin air](air) and [electrical power](power). The report says it supported them for about twice its design life.",
+    "sources": [
+      "1.12",
+      "1.42",
+      "1.50",
+      "1.135"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "engine",
+    "title": "Descent engine",
+    "body": "With the modules still connected, the descent engine put the spacecraft back on a path to Earth. The next large firing reduced the return time.",
+    "sources": [
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "air",
+    "title": "Cabin air",
+    "body": "A plastic bag and a suit hose connected command module cartridges to the lunar module air circuit. The cartridges removed carbon dioxide.",
+    "sources": [
+      "1.42",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "power",
+    "title": "Battery supply",
+    "body": "The lunar module had four descent batteries and two ascent batteries. It also supplied power to charge the command module batteries.",
+    "sources": [
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "command",
+    "title": "Command module",
+    "body": "The crew shut down the command module to save supplies for entry. Later they used its [entry batteries](entry) and [guidance system](guidance) to return to Earth.",
+    "sources": [
+      "1.77",
+      "1.12",
+      "1.8"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "entry",
+    "title": "Entry batteries",
+    "body": "The three entry batteries held 99 ampere-hours at shutdown. Power from the lunar module increased this to 118 ampere-hours. At landing, 29 ampere-hours remained.",
+    "sources": [
+      "1.48"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "guidance",
+    "title": "Guidance platform",
+    "body": "The crew used reference angles from the ground for the first alignment. They then used two stars to make a more precise adjustment.",
+    "sources": [
+      "1.69"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "ground",
+    "title": "Ground teams",
+    "body": "Flight controllers monitored supplies and tested the [entry sequence](simulator). The [recovery team](recovery) brought the crew to the ship after landing.",
+    "sources": [
+      "1.77",
+      "1.78",
+      "1.81"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "simulator",
+    "title": "Entry simulator",
+    "body": "Before they sent the entry procedures to the crew, the controllers checked them in a simulator. The procedures included the order for separating the modules.",
+    "sources": [
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "recovery",
+    "title": "Recovery team",
+    "body": "Swimmers secured flotation equipment to the command module. A helicopter took the astronauts to the recovery ship Iwo Jima.",
+    "sources": [
+      "1.81"
+    ],
+    "art": "../flight.svg"
+  }
+]

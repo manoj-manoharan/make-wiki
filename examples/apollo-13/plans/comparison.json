@@ -1,0 +1,133 @@
+[
+  {
+    "id": "home",
+    "title": "Two modules, different jobs",
+    "body": "The lunar module and the command module shared the work of the return. Compare their roles in [electrical power](power), [air treatment](air), [guidance](steering) and [entry](entry).",
+    "sources": [
+      "1.12",
+      "1.42",
+      "1.48",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "power",
+    "title": "Electrical power",
+    "body": "The [lunar module](supply) powered the crew’s equipment during the coast. The [command module](store) kept its battery power for entry.",
+    "sources": [
+      "1.7",
+      "1.12",
+      "1.48"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "supply",
+    "title": "Lunar module · Supply",
+    "body": "Four descent batteries and two ascent batteries provided power. After the second descent engine firing, the crew cut the load from about 30 amperes to 12.",
+    "sources": [
+      "1.50"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "store",
+    "title": "Command module · Reserve",
+    "body": "The three entry batteries had 99 ampere-hours available at shutdown. Charging from the lunar module increased this to 118 ampere-hours.",
+    "sources": [
+      "1.48"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "air",
+    "title": "Air treatment",
+    "body": "The [lunar module](circuit) provided the air circuit. [Command module cartridges](cartridges) extended its capacity to remove carbon dioxide.",
+    "sources": [
+      "1.42",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "circuit",
+    "title": "Lunar module · Air circuit",
+    "body": "The lunar module used its own cartridges first. Later, air flowed through additional cartridges and back into the same suit circuit.",
+    "sources": [
+      "1.42"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "cartridges",
+    "title": "Command module · Cartridges",
+    "body": "Ground teams tested how to connect the command module cartridges to suit hoses. The crew used plastic bags and tape in the new arrangement.",
+    "sources": [
+      "1.42",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "steering",
+    "title": "Guidance",
+    "body": "The [lunar module](course) guided maneuvers on the return. The [command module](guidance) used its own guidance for entry.",
+    "sources": [
+      "1.63",
+      "1.12",
+      "1.8"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "course",
+    "title": "Lunar module · Course",
+    "body": "Primary guidance controlled the first return maneuver. The last correction used the lunar module reaction control system under abort guidance.",
+    "sources": [
+      "1.63",
+      "1.12"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "guidance",
+    "title": "Command module · Alignment",
+    "body": "The crew used angles from ground control to start alignment. They used two stars to complete it. Reflections from the lunar module made star identification difficult.",
+    "sources": [
+      "1.69"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "entry",
+    "title": "Entry and landing",
+    "body": "The crew [released the lunar module](release) before entry. They [returned in the command module](landing).",
+    "sources": [
+      "1.12",
+      "1.8",
+      "1.81"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "release",
+    "title": "Lunar module · Separation",
+    "body": "The crew kept the lunar module attached to save electrical power. Pressure in the tunnel separated the spacecraft about an hour before entry.",
+    "sources": [
+      "1.12",
+      "1.78"
+    ],
+    "art": "../flight.svg"
+  },
+  {
+    "id": "landing",
+    "title": "Command module · Recovery",
+    "body": "The command module landed near the target. Swimmers attached flotation equipment. A helicopter took the crew to the recovery ship.",
+    "sources": [
+      "1.12",
+      "1.81"
+    ],
+    "art": "../flight.svg"
+  }
+]
